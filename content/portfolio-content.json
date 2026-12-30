@@ -1,0 +1,1902 @@
+{
+  "version": "1.1",
+  "defaultLocale": "en",
+  "media": {
+    "baseUrl": "https://ik.imagekit.io/coachcorner/portfolio"
+  },
+  "profile": {
+    "name": "Mohamed Usama",
+    "nameAr": "محمد أسامة",
+    "role": "Performance Marketer & Lead Generation Specialist",
+    "yearsExperience": 4,
+    "location": "Maadi, Cairo",
+    "markets": [
+      "Egypt",
+      "Saudi Arabia",
+      "UAE + GCC"
+    ],
+    "portrait": "/media/portrait/mohamed-usama.webp",
+    "cvUrl": "/mohamed-usama-cv.pdf"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/mohamed-usama-mediabuying/",
+    "email": "mohamedusama.smm@gmail.com",
+    "whatsapp": "201122980313",
+    "whatsappMessage": "Hi Mohamed, I found your portfolio and would like to discuss a project.",
+    "bookingUrl": null,
+    "contactEndpoint": "/api/contact"
+  },
+  "nav": [
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "How I work",
+      "href": "#workflow"
+    },
+    {
+      "label": "E-commerce",
+      "href": "#part-ecommerce"
+    },
+    {
+      "label": "B2B",
+      "href": "#part-b2b"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Performance marketing, connected.",
+    "heading": "Better revenue. Measurable growth.",
+    "serifAccent": "growth.",
+    "body": "I help ecommerce brands, B2B companies and service businesses connect paid media, creative testing and tracking to their next growth decision.",
+    "primaryCta": {
+      "label": "Message me on WhatsApp",
+      "href": "#contact"
+    },
+    "secondaryCta": {
+      "label": "See My Results",
+      "href": "#work"
+    },
+    "avatar": "/media/portrait/mohamed-usama-head.webp",
+    "avatarVideo": "/media/portrait/mohamed-usama-face.mp4",
+    "avatarPoster": "/media/portrait/mohamed-usama-face-poster.webp"
+  },
+  "workflow": {
+    "label": "Illustrative workflow — not live client data",
+    "tabs": [
+      {
+        "id": "ecommerce",
+        "label": "Ecommerce",
+        "scenario": "Visitors reach the product page, but the purchase journey needs a closer look.",
+        "actions": [
+          "Review the path from ad click to purchase",
+          "Validate key conversion events",
+          "Test the highest-priority friction point"
+        ],
+        "outputs": [
+          "Funnel review",
+          "Tracking check",
+          "Next experiment"
+        ]
+      },
+      {
+        "id": "leads",
+        "label": "Lead Generation",
+        "scenario": "Lead volume alone does not explain which inquiries are a good fit for the business.",
+        "actions": [
+          "Define the ideal customer and offer",
+          "Review landing page and form friction",
+          "Connect lead quality feedback to campaign decisions"
+        ],
+        "outputs": [
+          "ICP",
+          "Qualification",
+          "Campaign feedback"
+        ]
+      },
+      {
+        "id": "tracking",
+        "label": "Tracking",
+        "scenario": "Campaign decisions need a reliable view of what happens after the click.",
+        "actions": [
+          "Map the required events",
+          "Validate GA4 and GTM implementation",
+          "Check conversion paths and reporting gaps"
+        ],
+        "outputs": [
+          "Event map",
+          "QA notes",
+          "Measurement plan"
+        ]
+      }
+    ],
+    "eyebrow": "How I work",
+    "heading": "Every project starts with a diagnosis.",
+    "accent": "a diagnosis.",
+    "intro": "Before any budget moves, I review the signals across ads, tracking and the funnel, then recommend the next step to test."
+  },
+  "capabilities": {
+    "heading": "Six capabilities, one growth system.",
+    "items": [
+      {
+        "title": "Paid Media",
+        "body": "Meta, Google, TikTok and Snapchat campaigns built around structured tests."
+      },
+      {
+        "title": "Lead Generation",
+        "body": "Offers, forms and messaging journeys designed for qualified inquiries."
+      },
+      {
+        "title": "GA4 & GTM",
+        "body": "Event plans, tag implementation and conversion QA before scaling spend."
+      },
+      {
+        "title": "Funnel Analysis",
+        "body": "From ad click to checkout or inquiry: where the journey leaks."
+      },
+      {
+        "title": "Heatmaps",
+        "body": "User-behaviour review to find friction on landing and product pages."
+      },
+      {
+        "title": "AI Creative",
+        "body": "AI-assisted concepts, scripts, statics and short-form video for testing."
+      }
+    ]
+  },
+  "tools": {
+    "heading": "Tools in my workflow",
+    "note": "Workflow tools, not partnerships or endorsements.",
+    "items": [
+      "Meta Ads",
+      "Google Ads",
+      "TikTok Ads",
+      "Snapchat Ads",
+      "GA4",
+      "Google Tag Manager",
+      "Heatmaps",
+      "AI Creative",
+      "Shopify",
+      "WooCommerce",
+      "Salla",
+      "Zid",
+      "Looker Studio",
+      "Clay",
+      "Apollo",
+      "Lemlist",
+      "Zapier"
+    ]
+  },
+  "about": {
+    "heading": "Strategy, creative and measurement. Working together.",
+    "body": "I’m Mohamed Usama, a performance marketer and e-commerce media buyer with 4 years of experience. I work across paid campaigns, lead generation, tracking and marketing analysis, and AI-assisted creatives to help businesses understand what to improve and what to test next.",
+    "facts": [
+      {
+        "value": "4 years",
+        "label": "Marketing experience"
+      },
+      {
+        "value": "Ecommerce + B2B",
+        "label": "Business focus"
+      },
+      {
+        "value": "GA4 + GTM",
+        "label": "Measurement toolkit"
+      }
+    ]
+  },
+  "experience": {
+    "heading": "Where I’ve done the work.",
+    "intro": "In-house teams, agencies and growth partners across Egypt, the Gulf and North America.",
+    "items": [
+      {
+        "role": "Senior Media Buyer",
+        "company": "Learn N' Digital",
+        "logo": "/media/logos/learn-n-digital.webp",
+        "period": "09/2025 – Present",
+        "points": [
+          "Full-funnel lead generation for education products, from message-to-market fit to enrollment.",
+          "Budget allocation across accounts, scaling winning segments and cutting inefficient spend."
+        ]
+      },
+      {
+        "role": "Senior Media Buyer",
+        "company": "vxScaling",
+        "logo": "/media/logos/vxscaling.webp",
+        "period": "06/2025 – 12/2025",
+        "points": [
+          "Multi-channel campaigns on Meta, Snapchat, TikTok, X, LinkedIn and Google Ads.",
+          "A/B tests and audience segmentation; worked with creatives on ad visuals and copy."
+        ]
+      },
+      {
+        "role": "Senior Media Buyer",
+        "company": "Falakcart",
+        "logo": null,
+        "period": "03/2025 – 10/2025",
+        "points": [
+          "Ecommerce funnel optimization from ad click to checkout to lower cost per acquisition.",
+          "Scaled Snapchat, TikTok and Meta campaigns for dropshipping products in KSA."
+        ]
+      },
+      {
+        "role": "Media Buyer",
+        "company": "Serajj Digital Marketing",
+        "logo": "/media/logos/serajj.webp",
+        "period": "03/2025 – 10/2025",
+        "points": [
+          "KPI tracking and campaign reporting with clear improvement areas.",
+          "Coordinated creative delivery to specification and on schedule."
+        ]
+      },
+      {
+        "role": "Digital Marketing Executive",
+        "company": "Damson Real Estate Investment",
+        "logo": "/media/logos/damson.webp",
+        "period": "03/2024 – 03/2025",
+        "points": [
+          "Facebook, Google Search/Display, email and WhatsApp campaigns.",
+          "Worked with designers and developers on creative and technical requirements."
+        ]
+      },
+      {
+        "role": "Performance Marketing Specialist",
+        "company": "LeadBull LLC",
+        "logo": "/media/logos/leadbull.webp",
+        "period": "07/2024 – 11/2024",
+        "points": [
+          "Performance campaigns for multiple products in the Canadian and US markets."
+        ]
+      },
+      {
+        "role": "Digital Marketing Executive",
+        "company": "AN Marketing Agency",
+        "logo": "/media/logos/an-agency.webp",
+        "period": "06/2024 – 10/2024",
+        "points": [
+          "Ad scripts, pitches and promotional copy; creative brainstorming."
+        ]
+      },
+      {
+        "role": "Digital Marketing Executive",
+        "company": "Marketerz",
+        "logo": "/media/logos/marketerz.webp",
+        "period": "12/2023 – 05/2024",
+        "points": [
+          "Copy, scripts and content research on audience preferences and competitors."
+        ]
+      }
+    ],
+    "education": "B.Sc. Environmental Studies — Helwan University"
+  },
+  "services": [
+    {
+      "id": "paid-media",
+      "title": "Paid Media",
+      "body": "Campaign strategy, launch, structured testing and ongoing optimization across Meta, Google, TikTok and Snapchat."
+    },
+    {
+      "id": "lead-generation",
+      "title": "Lead Generation",
+      "body": "Audience research, offers and conversion journeys for B2B and service businesses, with a focus on lead quality."
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics & Tracking",
+      "body": "GA4, GTM, conversion events, funnel reporting and heatmap analysis to make decisions clearer."
+    },
+    {
+      "id": "ai-creative",
+      "title": "AI Creative",
+      "body": "Creative concepts, scripts, AI-assisted visuals and testing plans built around a marketing objective."
+    }
+  ],
+  "ecommerce": {
+    "eyebrow": "E-commerce + Analytics",
+    "heading": "Media buying that reads the numbers.",
+    "accent": "reads the numbers.",
+    "intro": "I buy media for online stores and set up the tracking behind it, so every spend decision comes from clean data and a clear analysis.",
+    "blocks": [
+      {
+        "label": "Media buying",
+        "title": "E-commerce media buyer",
+        "body": "Full-funnel campaigns on Meta, Google, TikTok and Snapchat for online stores, scaled on real purchase data, not platform guesses.",
+        "points": [
+          "Prospecting, retargeting and catalogue campaigns",
+          "Creative and offer testing tied to purchases",
+          "Pixel and conversion events checked before scaling",
+          "ROAS, CPA and order value read together"
+        ]
+      },
+      {
+        "label": "Tracking + analysis",
+        "title": "Tracking and marketing analysis",
+        "body": "I implement GA4 and Google Tag Manager end to end, then turn the data into reports that explain what is working and what to fix next.",
+        "points": [
+          "GA4 e-commerce events from product view to purchase",
+          "Custom events, parameters, user properties and User-ID",
+          "Data layer and JavaScript in GTM for advanced setups",
+          "Custom reports and Looker Studio dashboards",
+          "Funnel, channel and creative analysis to guide spend"
+        ]
+      }
+    ],
+    "funnel": {
+      "label": "GA4 purchase funnel",
+      "steps": [
+        {
+          "event": "view_item",
+          "label": "Product views",
+          "value": 100
+        },
+        {
+          "event": "add_to_cart",
+          "label": "Added to cart",
+          "value": 38
+        },
+        {
+          "event": "begin_checkout",
+          "label": "Started checkout",
+          "value": 19
+        },
+        {
+          "event": "purchase",
+          "label": "Purchased",
+          "value": 8.5
+        }
+      ],
+      "insightLabel": "Read",
+      "insight": "Biggest drop is product page to cart. Test the offer and the page before adding spend.",
+      "note": "Illustrative example, not client data."
+    },
+    "reach": [
+      {
+        "label": "Markets",
+        "items": [
+          "Egypt",
+          "Saudi Arabia",
+          "UAE",
+          "Kuwait",
+          "Qatar",
+          "Bahrain",
+          "Oman"
+        ],
+        "note": "Egypt and the whole GCC, in Arabic and English."
+      },
+      {
+        "label": "Industries",
+        "items": [
+          "E-commerce",
+          "Real estate",
+          "B2B",
+          "Services"
+        ],
+        "note": "The same tracking-first approach, adapted to each sales cycle."
+      }
+    ],
+    "platformsHeading": "Platforms I work on",
+    "platformsNote": "Workflow tools, not partnerships or endorsements.",
+    "platforms": [
+      {
+        "label": "Stores",
+        "items": [
+          {
+            "name": "Shopify",
+            "logo": "/media/ecom/shopify.webp"
+          },
+          {
+            "name": "WooCommerce",
+            "logo": "/media/ecom/woocommerce.webp"
+          },
+          {
+            "name": "Salla",
+            "logo": "/media/ecom/salla.webp"
+          },
+          {
+            "name": "Zid",
+            "logo": null
+          }
+        ]
+      },
+      {
+        "label": "Ads",
+        "items": [
+          {
+            "name": "Meta",
+            "logo": "/media/ecom/meta.webp"
+          },
+          {
+            "name": "Google Ads",
+            "logo": "/media/ecom/google-ads.webp"
+          },
+          {
+            "name": "TikTok Ads",
+            "logo": "/media/ecom/tiktok.webp"
+          },
+          {
+            "name": "Snapchat Ads",
+            "logo": "/media/ecom/snapchat.webp"
+          }
+        ]
+      },
+      {
+        "label": "Tracking + reporting",
+        "items": [
+          {
+            "name": "GA4",
+            "logo": "/media/ecom/ga4.webp"
+          },
+          {
+            "name": "Google Tag Manager",
+            "logo": "/media/ecom/gtm.webp"
+          },
+          {
+            "name": "Looker Studio",
+            "logo": "/media/ecom/looker-studio.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "gtm": {
+    "eyebrow": "GTM Engineering",
+    "heading": "Every lead enriched, routed and followed up.",
+    "accent": "followed up.",
+    "intro": "Paid media brings people in. GTM engineering makes sure the right ones get found, understood and contacted, inbound and outbound.",
+    "definition": {
+      "label": "Definition",
+      "title": "What is GTM engineering?",
+      "body": "GTM (go-to-market) engineering is the technical layer behind sales and marketing. Instead of buying a list and sending everyone the same message, a GTM engineer builds the data, automation and workflows that find the right accounts, enrich them with verified contact details, and route every lead to the right message at the right moment."
+    },
+    "approach": {
+      "label": "How I apply it",
+      "title": "Media buyer + GTM engineer",
+      "body": "Most outbound teams ignore ads, and most media buyers stop at the form fill. I connect both: one ICP list feeds my paid audiences and my outbound sequences, and every lead is enriched before anyone reaches out.",
+      "points": [
+        "Enrichment waterfalls in Clay with Apollo and Prospeo",
+        "Inbound leads from ads and forms enriched and routed in minutes",
+        "Outbound lists with verified emails and LinkedIn + email sequences",
+        "Buying signals scraped with Apify from LinkedIn and the web"
+      ]
+    },
+    "demo": {
+      "label": "Enrichment run",
+      "lead": "Inbound form lead",
+      "fields": [
+        {
+          "key": "Role",
+          "value": "Head of Growth",
+          "tool": "LinkedIn",
+          "logo": "/media/gtm/linkedin.webp"
+        },
+        {
+          "key": "Company",
+          "value": "B2B SaaS · Riyadh · 51–200",
+          "tool": "Apollo",
+          "logo": "/media/gtm/apollo.webp"
+        },
+        {
+          "key": "Work email",
+          "value": "Verified",
+          "tool": "Prospeo",
+          "logo": "/media/gtm/prospeo-icon.webp",
+          "ok": true
+        },
+        {
+          "key": "Signal",
+          "value": "Hiring 2 SDRs this month",
+          "tool": "Apify",
+          "logo": "/media/gtm/apify.webp"
+        },
+        {
+          "key": "ICP fit",
+          "value": "High · route to sales",
+          "tool": "Clay",
+          "logo": "/media/gtm/clay-icon.webp",
+          "ok": true
+        }
+      ],
+      "note": "Illustrative example, not client data."
+    },
+    "lanesHeading": "Two lanes, one list.",
+    "lanesAccent": "one list.",
+    "lanesBody": "Inbound and outbound share the same ICP and the same enrichment, so a lead is treated the same way however it arrives.",
+    "lanes": [
+      {
+        "id": "inbound",
+        "label": "Inbound",
+        "title": "Leads that come to you",
+        "steps": [
+          {
+            "title": "Capture",
+            "body": "Lead ads on Meta and LinkedIn, plus landing-page forms.",
+            "logos": [
+              {
+                "id": "linkedin",
+                "name": "LinkedIn",
+                "logo": "/media/gtm/linkedin.webp"
+              }
+            ]
+          },
+          {
+            "title": "Enrich instantly",
+            "body": "Role, company, size and a verified email pulled the moment the form lands.",
+            "logos": [
+              {
+                "id": "clay",
+                "name": "Clay",
+                "logo": "/media/gtm/clay-icon.webp"
+              },
+              {
+                "id": "apollo",
+                "name": "Apollo",
+                "logo": "/media/gtm/apollo.webp"
+              },
+              {
+                "id": "prospeo",
+                "name": "Prospeo",
+                "logo": "/media/gtm/prospeo-icon.webp"
+              }
+            ]
+          },
+          {
+            "title": "Score and route",
+            "body": "Matched against the ICP: strong fits go straight to sales, the rest to nurture.",
+            "logos": [
+              {
+                "id": "clay",
+                "name": "Clay",
+                "logo": "/media/gtm/clay-icon.webp"
+              }
+            ]
+          },
+          {
+            "title": "Fast follow-up",
+            "body": "A personalised first touch while intent is still fresh.",
+            "logos": [
+              {
+                "id": "lemlist",
+                "name": "Lemlist",
+                "logo": "/media/gtm/lemlist.webp"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "outbound",
+        "label": "Outbound",
+        "title": "Leads you go and get",
+        "steps": [
+          {
+            "title": "Build the ICP list",
+            "body": "Accounts and decision-makers that match, sourced from Apollo and LinkedIn.",
+            "logos": [
+              {
+                "id": "apollo",
+                "name": "Apollo",
+                "logo": "/media/gtm/apollo.webp"
+              },
+              {
+                "id": "linkedin",
+                "name": "LinkedIn",
+                "logo": "/media/gtm/linkedin.webp"
+              }
+            ]
+          },
+          {
+            "title": "Find the signal",
+            "body": "Hiring posts, engagement and company changes scraped to time the outreach.",
+            "logos": [
+              {
+                "id": "apify",
+                "name": "Apify",
+                "logo": "/media/gtm/apify.webp"
+              },
+              {
+                "id": "linkedin",
+                "name": "LinkedIn",
+                "logo": "/media/gtm/linkedin.webp"
+              }
+            ]
+          },
+          {
+            "title": "Enrich and verify",
+            "body": "Waterfall enrichment for emails and phones. Only verified contacts get sent.",
+            "logos": [
+              {
+                "id": "clay",
+                "name": "Clay",
+                "logo": "/media/gtm/clay-icon.webp"
+              },
+              {
+                "id": "prospeo",
+                "name": "Prospeo",
+                "logo": "/media/gtm/prospeo-icon.webp"
+              }
+            ]
+          },
+          {
+            "title": "Multichannel sequences",
+            "body": "Email and LinkedIn touches that reference the signal, not a template.",
+            "logos": [
+              {
+                "id": "lemlist",
+                "name": "Lemlist",
+                "logo": "/media/gtm/lemlist.webp"
+              },
+              {
+                "id": "smartlead",
+                "name": "Smartlead",
+                "logo": "/media/gtm/smartlead.webp"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "merge": {
+      "title": "Qualified conversation",
+      "body": "Both lanes end in the same place: a booked call, with the full enriched record attached."
+    },
+    "stackHeading": "GTM stack",
+    "stackNote": "Workflow tools, not partnerships or endorsements.",
+    "stack": [
+      {
+        "id": "clay",
+        "name": "Clay",
+        "role": "Enrichment + workflows",
+        "logo": "/media/gtm/clay-icon.webp"
+      },
+      {
+        "id": "apollo",
+        "name": "Apollo",
+        "role": "Contacts + lists",
+        "logo": "/media/gtm/apollo.webp"
+      },
+      {
+        "id": "prospeo",
+        "name": "Prospeo",
+        "role": "Email finding",
+        "logo": "/media/gtm/prospeo-icon.webp"
+      },
+      {
+        "id": "apify",
+        "name": "Apify",
+        "role": "Scraping + signals",
+        "logo": "/media/gtm/apify.webp"
+      },
+      {
+        "id": "linkedin",
+        "name": "LinkedIn",
+        "role": "Prospecting + ads",
+        "logo": "/media/gtm/linkedin.webp"
+      },
+      {
+        "id": "lemlist",
+        "name": "Lemlist",
+        "role": "Email + LinkedIn sequences",
+        "logo": "/media/gtm/lemlist.webp"
+      },
+      {
+        "id": "smartlead",
+        "name": "Smartlead",
+        "role": "Cold email at scale",
+        "logo": "/media/gtm/smartlead.webp"
+      }
+    ],
+    "system": {
+      "heading": "The full B2B system, from sourcing to close.",
+      "accent": "sourcing to close.",
+      "items": [
+        {
+          "title": "Account-based marketing",
+          "body": "Target accounts reached by ads and outreach at the same time, across the whole buying committee."
+        },
+        {
+          "title": "AI personalisation at scale",
+          "body": "Openers and angles written per prospect with AI, reviewed before anything is sent."
+        },
+        {
+          "title": "Landing pages + lead magnets",
+          "body": "Pages and offers built to capture warm inbound leads, not just traffic."
+        },
+        {
+          "title": "CRO + behavioural psychology",
+          "body": "Friction, trust and motivation reviewed across the funnel to lift conversion at every step."
+        },
+        {
+          "title": "Automated workflows (Zapier)",
+          "body": "Leads captured, qualified and routed into the CRM with no manual copy-paste."
+        },
+        {
+          "title": "Converting booked calls",
+          "body": "Reminders, pre-call context and follow-ups that turn booked calls into closed deals."
+        },
+        {
+          "title": "B2B growth foundation",
+          "body": "ICP, offer and positioning defined first, so every list, ad and message points at the same buyer."
+        },
+        {
+          "title": "LinkedIn lead generation",
+          "body": "Profile, content and outreach working together to start conversations with decision-makers."
+        },
+        {
+          "title": "Lead lists + enrichment",
+          "body": "Targeted lists built and enriched automatically, so outreach starts from verified data."
+        }
+      ],
+      "visible": 6
+    }
+  },
+  "results": {
+    "heading": "Campaign snapshots.",
+    "intro": "Real screenshots from accounts I managed. Client names are hidden; figures are as reported by each platform for the period shown.",
+    "disclaimer": "Platform-reported figures. Store totals include all traffic sources, not only paid media. Percent arrows in store dashboards compare against the previous period; they are not ROAS.",
+    "items": [
+      {
+        "id": "meta-bfcm",
+        "image": "/media/results/meta-black-friday-campaigns.webp",
+        "width": 1301,
+        "height": 472,
+        "platform": "Meta",
+        "sector": "Ecommerce",
+        "market": "Egypt",
+        "period": "Black Friday 2025",
+        "title": "Black Friday campaign breakdown",
+        "metrics": [
+          {
+            "label": "Purchase conversion value",
+            "value": "EGP 11.66M",
+            "highlight": true
+          },
+          {
+            "label": "Avg. purchase ROAS (Meta-reported)",
+            "value": "17.76",
+            "highlight": true
+          },
+          {
+            "label": "Avg. cost per purchase",
+            "value": "EGP 77.36"
+          }
+        ],
+        "group": "ecommerce"
+      },
+      {
+        "id": "store-bfcm",
+        "image": "/media/results/shopify-bfcm-overview.webp",
+        "width": 1293,
+        "height": 462,
+        "platform": "Store",
+        "sector": "Ecommerce",
+        "market": "Egypt",
+        "period": "Nov 20 – Dec 5, 2025",
+        "title": "Store overview during the BFCM push",
+        "metrics": [
+          {
+            "label": "Total sales (all channels)",
+            "value": "EGP 13.06M",
+            "highlight": true
+          },
+          {
+            "label": "Orders",
+            "value": "10,119",
+            "highlight": true
+          },
+          {
+            "label": "Conversion rate",
+            "value": "3.53%"
+          }
+        ],
+        "group": "ecommerce"
+      },
+      {
+        "id": "tiktok-bfcm",
+        "image": "/media/results/tiktok-bfcm-pivot.webp",
+        "width": 1187,
+        "height": 665,
+        "platform": "TikTok",
+        "sector": "Ecommerce",
+        "market": "Egypt",
+        "period": "Nov 20 – Dec 5, 2025",
+        "title": "TikTok campaigns in the same window",
+        "metrics": [
+          {
+            "label": "Purchase value",
+            "value": "EGP 1.02M",
+            "highlight": true
+          },
+          {
+            "label": "Website purchases",
+            "value": "766",
+            "highlight": true
+          },
+          {
+            "label": "Cost per purchase",
+            "value": "EGP 125.08"
+          }
+        ],
+        "group": "ecommerce"
+      },
+      {
+        "id": "meta-sep",
+        "image": "/media/results/meta-adsets-sep.webp",
+        "width": 1187,
+        "height": 583,
+        "platform": "Meta",
+        "sector": "Ecommerce",
+        "market": "Egypt",
+        "period": "From Sep 9, 2025",
+        "title": "Bundle and lookalike ad sets",
+        "metrics": [
+          {
+            "label": "Website purchases",
+            "value": "6,313",
+            "highlight": true
+          },
+          {
+            "label": "Reach",
+            "value": "599,692",
+            "highlight": true
+          },
+          {
+            "label": "Amount spent",
+            "value": "EGP 392.6K"
+          }
+        ],
+        "group": "ecommerce"
+      },
+      {
+        "id": "store-sep",
+        "image": "/media/results/shopify-sep-overview.webp",
+        "width": 1181,
+        "height": 343,
+        "platform": "Store",
+        "sector": "Ecommerce",
+        "market": "Egypt",
+        "period": "Sep 9 – 23, 2025",
+        "title": "Store overview, September",
+        "metrics": [
+          {
+            "label": "Total sales (all channels)",
+            "value": "EGP 12.14M",
+            "highlight": true
+          },
+          {
+            "label": "Orders",
+            "value": "7,400",
+            "highlight": true
+          },
+          {
+            "label": "Conversion rate",
+            "value": "3.33%"
+          }
+        ],
+        "group": "ecommerce"
+      },
+      {
+        "id": "meta-umrah",
+        "image": "/media/results/meta-umrah-messaging.webp",
+        "width": 1163,
+        "height": 972,
+        "platform": "Meta",
+        "sector": "Travel · Lead generation",
+        "market": "Egypt",
+        "period": "Campaign lifetime",
+        "title": "Umrah packages via messaging ads",
+        "metrics": [
+          {
+            "label": "Conversations started",
+            "value": "212 + 393",
+            "highlight": true
+          },
+          {
+            "label": "Cost per conversation",
+            "value": "EGP 14.65 / 8.78",
+            "highlight": true
+          }
+        ],
+        "group": "leadgen"
+      },
+      {
+        "id": "google-dental-jul",
+        "image": "/media/results/google-dental-july.webp",
+        "width": 1163,
+        "height": 742,
+        "platform": "Google",
+        "sector": "Healthcare · Lead generation",
+        "market": "UAE",
+        "period": "Jul 1 – 31, 2025",
+        "title": "Dental clinic call campaign",
+        "metrics": [
+          {
+            "label": "Call clicks",
+            "value": "118",
+            "highlight": true
+          },
+          {
+            "label": "Clicks",
+            "value": "617",
+            "highlight": true
+          },
+          {
+            "label": "Spend",
+            "value": "AED 1,249.60"
+          }
+        ],
+        "group": "leadgen"
+      },
+      {
+        "id": "google-dental-sep",
+        "image": "/media/results/google-dental-calls-sep.webp",
+        "width": 1742,
+        "height": 800,
+        "platform": "Google",
+        "sector": "Healthcare · Lead generation",
+        "market": "UAE",
+        "period": "Sep 1 – 20, 2025",
+        "title": "Dental clinic call campaign, September",
+        "metrics": [
+          {
+            "label": "Call clicks",
+            "value": "58",
+            "highlight": true
+          },
+          {
+            "label": "Clicks",
+            "value": "375",
+            "highlight": true
+          },
+          {
+            "label": "Spend",
+            "value": "AED 845.59"
+          }
+        ],
+        "group": "leadgen"
+      },
+      {
+        "id": "google-donation-a",
+        "image": "/media/results/google-donation-sep-2.webp",
+        "width": 1187,
+        "height": 497,
+        "platform": "Google",
+        "sector": "Nonprofit · Donations",
+        "market": "Europe (EUR campaign)",
+        "period": "Sep 2 – 21, 2025",
+        "title": "Donation sales-performance campaign",
+        "metrics": [
+          {
+            "label": "Conversions",
+            "value": "72",
+            "highlight": true
+          },
+          {
+            "label": "Clicks",
+            "value": "50K",
+            "highlight": true
+          },
+          {
+            "label": "Cost / conversion",
+            "value": "$40.66"
+          }
+        ],
+        "group": "leadgen"
+      },
+      {
+        "id": "google-donation-b",
+        "image": "/media/results/google-donation-sep-10.webp",
+        "width": 1130,
+        "height": 500,
+        "platform": "Google",
+        "sector": "Nonprofit · Donations",
+        "market": "Europe (EUR campaign)",
+        "period": "Sep 10 – 21, 2025",
+        "title": "Same campaign after optimization window",
+        "metrics": [
+          {
+            "label": "Conversions",
+            "value": "39",
+            "highlight": true
+          },
+          {
+            "label": "Cost / conversion",
+            "value": "$19.60",
+            "highlight": true
+          },
+          {
+            "label": "Clicks",
+            "value": "8.46K"
+          }
+        ],
+        "group": "leadgen"
+      },
+      {
+        "id": "tiktok-uae",
+        "image": "/media/results/tiktok-uae-sep.webp",
+        "width": 878,
+        "height": 619,
+        "platform": "TikTok",
+        "sector": "Ecommerce",
+        "market": "UAE",
+        "period": "Sep 1 – 20, 2025",
+        "title": "UAE conversion campaign",
+        "metrics": [
+          {
+            "label": "Conversions",
+            "value": "60",
+            "highlight": true
+          },
+          {
+            "label": "Cost / conversion",
+            "value": "AED 55.19",
+            "highlight": true
+          },
+          {
+            "label": "Cost",
+            "value": "AED 3,311.22"
+          }
+        ],
+        "group": "ecommerce"
+      },
+      {
+        "id": "tiktok-ksa",
+        "image": "/media/results/tiktok-ksa-spring.webp",
+        "width": 944,
+        "height": 615,
+        "platform": "TikTok",
+        "sector": "Ecommerce · Dropshipping",
+        "market": "Saudi Arabia",
+        "period": "Mar 1 – Jul 12, 2025",
+        "title": "KSA test-and-scale bursts",
+        "metrics": [
+          {
+            "label": "Conversions",
+            "value": "459",
+            "highlight": true
+          },
+          {
+            "label": "Impressions",
+            "value": "160,875",
+            "highlight": true
+          },
+          {
+            "label": "Cost",
+            "value": "SAR 793.96"
+          }
+        ],
+        "group": "ecommerce"
+      },
+      {
+        "id": "store-ksa",
+        "image": "/media/results/ksa-store-sales.webp",
+        "width": 1047,
+        "height": 516,
+        "platform": "Store",
+        "sector": "Ecommerce · Dropshipping",
+        "market": "Saudi Arabia",
+        "period": "Spring 2025",
+        "title": "KSA store sales dashboard",
+        "metrics": [
+          {
+            "label": "Total sales",
+            "value": "SAR 103.7K",
+            "highlight": true
+          },
+          {
+            "label": "Orders",
+            "value": "495",
+            "highlight": true
+          }
+        ],
+        "group": "ecommerce"
+      },
+      {
+        "id": "meta-backpack",
+        "image": "/media/results/meta-kids-backpack.webp",
+        "width": 758,
+        "height": 331,
+        "platform": "Meta",
+        "sector": "Ecommerce",
+        "market": "Egypt",
+        "period": "Campaign lifetime",
+        "title": "Kids’ backpack sales campaign",
+        "metrics": [
+          {
+            "label": "Website purchases",
+            "value": "213",
+            "highlight": true
+          },
+          {
+            "label": "Cost per purchase",
+            "value": "EGP 64.41",
+            "highlight": true
+          }
+        ],
+        "group": "ecommerce"
+      },
+      {
+        "id": "meta-character",
+        "image": "/media/results/meta-character-product.webp",
+        "width": 733,
+        "height": 314,
+        "platform": "Meta",
+        "sector": "Ecommerce",
+        "market": "Egypt",
+        "period": "Campaign lifetime",
+        "title": "Character product sales campaign",
+        "metrics": [
+          {
+            "label": "Website purchases",
+            "value": "69",
+            "highlight": true
+          },
+          {
+            "label": "Cost per purchase",
+            "value": "EGP 44.79",
+            "highlight": true
+          }
+        ],
+        "group": "ecommerce"
+      }
+    ],
+    "sets": [
+      {
+        "id": "work",
+        "group": "ecommerce",
+        "eyebrow": "E-commerce results",
+        "heading": "E-commerce campaign snapshots.",
+        "accent": "snapshots.",
+        "intro": "Real screenshots from store and ad accounts I managed in Egypt, Saudi Arabia and the UAE. Client names are hidden; figures are as reported by each platform for the period shown."
+      },
+      {
+        "id": "leadgen-work",
+        "group": "leadgen",
+        "eyebrow": "Lead generation results",
+        "heading": "Lead generation snapshots.",
+        "accent": "snapshots.",
+        "intro": "Lead, call and donation campaigns for travel, healthcare and nonprofit clients. Client names are hidden; figures are as reported by each platform for the period shown."
+      }
+    ]
+  },
+  "creative": {
+    "heading": "Creative I’ve made for testing.",
+    "intro": "AI-assisted statics, product films, UGC-style concepts and motion pieces — each built to test an angle, not just to look good.",
+    "items": [
+      {
+        "id": "flora-control",
+        "type": "image",
+        "src": "/media/creative/flora-control.webp",
+        "width": 1080,
+        "height": 1350,
+        "title": "B2B SaaS — collections, control variant",
+        "category": "Static"
+      },
+      {
+        "id": "flora-laptop",
+        "type": "image",
+        "src": "/media/creative/flora-laptop.webp",
+        "width": 1080,
+        "height": 1350,
+        "title": "B2B SaaS — collections, ‘scattered files’ angle",
+        "category": "Static"
+      },
+      {
+        "id": "flora-negative",
+        "type": "image",
+        "src": "/media/creative/flora-negative.webp",
+        "width": 1080,
+        "height": 1350,
+        "title": "B2B SaaS — collections, negative angle",
+        "category": "Static"
+      },
+      {
+        "id": "streetwear-1",
+        "type": "video",
+        "src": "/media/creative/streetwear-ad-1.mp4",
+        "poster": "/media/creative/streetwear-ad-1.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Streetwear ‘71’ — runway walk",
+        "category": "Fashion"
+      },
+      {
+        "id": "chocolate",
+        "type": "video",
+        "src": "/media/creative/chocolate-wafer-ad.mp4",
+        "poster": "/media/creative/chocolate-wafer-ad.webp",
+        "width": 720,
+        "height": 1280,
+        "title": "Chocolate wafer — food commercial",
+        "category": "Product"
+      },
+      {
+        "id": "skincare-ugc",
+        "type": "video",
+        "src": "/media/creative/product-motion-3.mp4",
+        "poster": "/media/creative/product-motion-3.webp",
+        "width": 1244,
+        "height": 1664,
+        "title": "Skincare — UGC-style ad",
+        "category": "UGC"
+      },
+      {
+        "id": "arabic-comparison",
+        "type": "image",
+        "src": "/media/creative/arabic-comparison-ad.webp",
+        "width": 1728,
+        "height": 2304,
+        "title": "B2B SaaS — Arabic comparison ad",
+        "category": "Static"
+      },
+      {
+        "id": "cardholder-2",
+        "type": "video",
+        "src": "/media/creative/cardholder-ad-2.mp4",
+        "poster": "/media/creative/cardholder-ad-2.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Cardholder — ‘Your wallet is too big’",
+        "category": "Product"
+      },
+      {
+        "id": "brand-film",
+        "type": "video",
+        "src": "/media/creative/brand-film-1.mp4",
+        "poster": "/media/creative/brand-film-1.webp",
+        "width": 1280,
+        "height": 720,
+        "title": "Fintech card — product motion",
+        "category": "Motion"
+      },
+      {
+        "id": "arabic-linkedin",
+        "type": "image",
+        "src": "/media/creative/arabic-linkedin-ad.webp",
+        "width": 1728,
+        "height": 2304,
+        "title": "B2B SaaS — Arabic LinkedIn ad",
+        "category": "Static"
+      },
+      {
+        "id": "supermarket",
+        "type": "video",
+        "src": "/media/creative/stop-motion-supermarket.mp4",
+        "poster": "/media/creative/stop-motion-supermarket.webp",
+        "width": 1280,
+        "height": 720,
+        "title": "Supermarket — stop-motion character",
+        "category": "AI Video"
+      },
+      {
+        "id": "embroidery",
+        "type": "video",
+        "src": "/media/creative/embroidery-detail.mp4",
+        "poster": "/media/creative/embroidery-detail.webp",
+        "width": 720,
+        "height": 1280,
+        "title": "Embroidery — fabric macro",
+        "category": "Fashion"
+      },
+      {
+        "id": "static-ibp",
+        "type": "image",
+        "src": "/media/creative/static-ad-6.webp",
+        "width": 1080,
+        "height": 1350,
+        "title": "B2B SaaS — insurance brokers static",
+        "category": "Static"
+      },
+      {
+        "id": "arabic-video-1",
+        "type": "video",
+        "src": "/media/creative/arabic-video-1.mp4",
+        "poster": "/media/creative/arabic-video-1.webp",
+        "width": 1344,
+        "height": 768,
+        "title": "VOX — Arabic motion title",
+        "category": "Motion"
+      },
+      {
+        "id": "cardholder-1",
+        "type": "video",
+        "src": "/media/creative/cardholder-ad-1.mp4",
+        "poster": "/media/creative/cardholder-ad-1.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Cardholder — product close-ups",
+        "category": "Product"
+      },
+      {
+        "id": "streetwear-2",
+        "type": "video",
+        "src": "/media/creative/streetwear-ad-2.mp4",
+        "poster": "/media/creative/streetwear-ad-2.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Streetwear ‘71’ — studio",
+        "category": "Fashion"
+      },
+      {
+        "id": "bodega",
+        "type": "video",
+        "src": "/media/creative/felted-bodega.mp4",
+        "poster": "/media/creative/felted-bodega.webp",
+        "width": 1280,
+        "height": 720,
+        "title": "Felted bodega — stop-motion concept",
+        "category": "AI Video"
+      },
+      {
+        "id": "denim-walk",
+        "type": "video",
+        "src": "/media/creative/denim-walk.mp4",
+        "poster": "/media/creative/denim-walk.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Denim — studio walk",
+        "category": "Fashion"
+      },
+      {
+        "id": "course-promo",
+        "type": "video",
+        "src": "/media/creative/product-motion-2.mp4",
+        "poster": "/media/creative/product-motion-2.webp",
+        "width": 1244,
+        "height": 740,
+        "title": "AI course — macro promo",
+        "category": "Motion"
+      },
+      {
+        "id": "two-piece",
+        "type": "video",
+        "src": "/media/creative/two-piece-studio.mp4",
+        "poster": "/media/creative/two-piece-studio.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Two-piece set — studio presentation",
+        "category": "Fashion"
+      },
+      {
+        "id": "arabic-video-2",
+        "type": "video",
+        "src": "/media/creative/arabic-video-2.mp4",
+        "poster": "/media/creative/arabic-video-2.webp",
+        "width": 1344,
+        "height": 768,
+        "title": "RCP — Arabic motion title",
+        "category": "Motion"
+      },
+      {
+        "id": "battlefield",
+        "type": "video",
+        "src": "/media/creative/battlefield-duel.mp4",
+        "poster": "/media/creative/battlefield-duel.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Animated duel — AI animation",
+        "category": "AI Video"
+      },
+      {
+        "id": "bw-denim",
+        "type": "video",
+        "src": "/media/creative/bw-restore.mp4",
+        "poster": "/media/creative/bw-restore.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Denim — black & white restyle",
+        "category": "Fashion"
+      },
+      {
+        "id": "interior",
+        "type": "video",
+        "src": "/media/creative/product-motion-1.mp4",
+        "poster": "/media/creative/product-motion-1.webp",
+        "width": 1920,
+        "height": 1080,
+        "title": "Cinematic interior — AI scene",
+        "category": "AI Video"
+      },
+      {
+        "id": "streetwear-3",
+        "type": "video",
+        "src": "/media/creative/streetwear-ad-3.mp4",
+        "poster": "/media/creative/streetwear-ad-3.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Streetwear — material detail",
+        "category": "Fashion"
+      },
+      {
+        "id": "vox-motion",
+        "type": "video",
+        "src": "/media/creative/vox-motion-graphics.mp4",
+        "poster": "/media/creative/vox-motion-graphics.webp",
+        "width": 854,
+        "height": 480,
+        "title": "Fintech card — motion graphics",
+        "category": "Motion"
+      },
+      {
+        "id": "pink-set",
+        "type": "video",
+        "src": "/media/creative/pink-set-loop.mp4",
+        "poster": "/media/creative/pink-set-loop.webp",
+        "width": 135,
+        "height": 240,
+        "title": "Lounge set — short loop",
+        "category": "Fashion"
+      },
+      {
+        "id": "sunscreen-beach-citrus",
+        "type": "image",
+        "src": "/media/creative/sunscreen-beach-citrus.webp",
+        "width": 1080,
+        "height": 1080,
+        "title": "Sunscreen SPF 50 — beach and citrus",
+        "category": "Product"
+      },
+      {
+        "id": "sunscreen-poolside",
+        "type": "image",
+        "src": "/media/creative/sunscreen-poolside.webp",
+        "width": 1080,
+        "height": 1396,
+        "title": "Sunscreen SPF 50 — poolside scene",
+        "category": "Product"
+      },
+      {
+        "id": "sunscreen-sand-starfish",
+        "type": "image",
+        "src": "/media/creative/sunscreen-sand-starfish.webp",
+        "width": 1080,
+        "height": 1080,
+        "title": "Sunscreen SPF 50 — sand and starfish",
+        "category": "Product"
+      },
+      {
+        "id": "sunscreen-beach-towel",
+        "type": "image",
+        "src": "/media/creative/sunscreen-beach-towel.webp",
+        "width": 1080,
+        "height": 1396,
+        "title": "Sunscreen SPF 50 — beach towel flat lay",
+        "category": "Product"
+      },
+      {
+        "id": "sunscreen-shells-pearls",
+        "type": "image",
+        "src": "/media/creative/sunscreen-shells-pearls.webp",
+        "width": 1080,
+        "height": 1080,
+        "title": "Sunscreen SPF 50 — shells and pearls",
+        "category": "Product"
+      },
+      {
+        "id": "peach-oil-float",
+        "type": "image",
+        "src": "/media/creative/peach-oil-float.webp",
+        "width": 1080,
+        "height": 1396,
+        "title": "Peach body care — floating fruit",
+        "category": "Product"
+      },
+      {
+        "id": "peach-oil-basket",
+        "type": "image",
+        "src": "/media/creative/peach-oil-basket.webp",
+        "width": 1080,
+        "height": 1396,
+        "title": "Peach body care — basket scene",
+        "category": "Product"
+      },
+      {
+        "id": "serum-winter-snow",
+        "type": "image",
+        "src": "/media/creative/serum-winter-snow.webp",
+        "width": 1080,
+        "height": 804,
+        "title": "Skincare serum — winter snow scene",
+        "category": "Product"
+      },
+      {
+        "id": "smartphone-water-spot",
+        "type": "video",
+        "src": "/media/creative/smartphone-water-spot.mp4",
+        "poster": "/media/creative/smartphone-water-spot.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Smartphone — water-resistance spot",
+        "category": "AI Video"
+      },
+      {
+        "id": "burger-build",
+        "type": "video",
+        "src": "/media/creative/burger-build.mp4",
+        "poster": "/media/creative/burger-build.webp",
+        "width": 360,
+        "height": 640,
+        "title": "Restaurant — burger build close-up",
+        "category": "AI Video"
+      },
+      {
+        "id": "founder-laptop-chaos",
+        "type": "video",
+        "src": "/media/creative/founder-laptop-chaos.mp4",
+        "poster": "/media/creative/founder-laptop-chaos.webp",
+        "width": 640,
+        "height": 360,
+        "title": "B2B — overwhelmed founder at laptop",
+        "category": "AI Video"
+      },
+      {
+        "id": "office-call-ugc",
+        "type": "video",
+        "src": "/media/creative/office-call-ugc.mp4",
+        "poster": "/media/creative/office-call-ugc.webp",
+        "width": 640,
+        "height": 360,
+        "title": "B2B — office call scene",
+        "category": "AI Video"
+      }
+    ],
+    "visible": 9
+  },
+  "process": [
+    {
+      "step": 1,
+      "title": "Discover",
+      "body": "Understand the business, audience, offer and current constraints."
+    },
+    {
+      "step": 2,
+      "title": "Measure",
+      "body": "Review tracking and define the signals that matter."
+    },
+    {
+      "step": 3,
+      "title": "Test",
+      "body": "Prioritize campaign, creative and funnel experiments."
+    },
+    {
+      "step": 4,
+      "title": "Optimize",
+      "body": "Use results and lead-quality feedback to choose the next action."
+    }
+  ],
+  "values": [
+    {
+      "title": "Clear scope",
+      "body": "We agree on goals, deliverables and what is out of scope before spend moves."
+    },
+    {
+      "title": "Measurable decisions",
+      "body": "Every test has a metric and a decision rule, not a gut feeling."
+    },
+    {
+      "title": "Creative + analysis",
+      "body": "Concepts are written against the data, then judged by it."
+    },
+    {
+      "title": "Actionable reporting",
+      "body": "Reports end with the next action, not a wall of numbers."
+    }
+  ],
+  "measurement": {
+    "heading": "From scattered signals to clearer decisions.",
+    "body": "Before scaling spend, the measurement layer has to be trusted. These are the three places I check first, together with your team.",
+    "cards": [
+      {
+        "title": "GA4",
+        "label": "Funnel visibility",
+        "body": "Map the journey from session to conversion and see where users drop."
+      },
+      {
+        "title": "GTM",
+        "label": "Event accuracy",
+        "body": "Check that tags fire once, with the right parameters, on the right action."
+      },
+      {
+        "title": "Heatmaps",
+        "label": "Behaviour diagnosis",
+        "body": "Watch where attention and clicks actually go on key pages."
+      }
+    ]
+  },
+  "audiences": [
+    {
+      "id": "ecommerce",
+      "label": "Ecommerce",
+      "heading": "Connect the ad click to the purchase journey.",
+      "points": [
+        "Campaign and creative tests",
+        "Funnel friction review",
+        "Conversion measurement"
+      ],
+      "example": {
+        "type": "Illustrative scope",
+        "focus": "Purchase journey",
+        "review": "Product page to checkout",
+        "output": "Prioritized testing plan"
+      }
+    },
+    {
+      "id": "b2b",
+      "label": "B2B",
+      "heading": "Build a clearer path to qualified conversations.",
+      "points": [
+        "Ideal customer and offer research",
+        "Lead-generation journeys",
+        "Lead-quality feedback"
+      ],
+      "example": {
+        "type": "Illustrative scope",
+        "focus": "Qualified inquiries",
+        "review": "Offer, audience and form",
+        "output": "Lead-generation action plan"
+      }
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "heading": "Turn interest into relevant inquiries.",
+      "points": [
+        "Service-led messaging",
+        "Landing page and contact paths",
+        "Inquiry tracking and follow-up feedback"
+      ],
+      "example": {
+        "type": "Illustrative scope",
+        "focus": "Relevant inquiries",
+        "review": "Ad to contact journey",
+        "output": "Campaign and measurement plan"
+      }
+    }
+  ],
+  "comparison": {
+    "title": "From scattered metrics to a connected journey.",
+    "left": "Scattered metrics",
+    "right": "Connected journey",
+    "caption": "Illustrative views of a measurement workflow. Not a client before-and-after result.",
+    "initialPercent": 50
+  },
+  "certifications": {
+    "heading": "Certifications & training.",
+    "items": [
+      {
+        "id": "udemy-ga4",
+        "title": "Advanced GA4 Implementation with Tag Manager",
+        "issuer": "Udemy",
+        "date": "Feb 2026",
+        "image": "/media/certs/udemy-ga4-gtm.webp",
+        "width": 800,
+        "height": 595
+      },
+      {
+        "id": "gtm-eng",
+        "title": "GTM Engineering Masterclass",
+        "issuer": "Iskala Business Solutions",
+        "date": "2026",
+        "image": "/media/certs/iskala-gtm-engineering.webp",
+        "width": 800,
+        "height": 565
+      },
+      {
+        "id": "dc-mkt",
+        "title": "Marketing Analytics for Business",
+        "issuer": "DataCamp",
+        "date": "Oct 2025",
+        "image": "/media/certs/datacamp-marketing-analytics.webp",
+        "width": 800,
+        "height": 461
+      },
+      {
+        "id": "claude-fluency",
+        "title": "AI Fluency: Framework & Foundations",
+        "issuer": "Claude Academy",
+        "date": "Dec 2026",
+        "image": "/media/certs/claude-ai-fluency.webp",
+        "width": 1200,
+        "height": 878
+      },
+      {
+        "id": "claude-code",
+        "title": "Claude Code 101",
+        "issuer": "Claude Academy",
+        "date": "Dec 2026",
+        "image": "/media/certs/claude-code-101.webp",
+        "width": 1200,
+        "height": 878
+      },
+      {
+        "id": "dc-ml",
+        "title": "Understanding Machine Learning",
+        "issuer": "DataCamp",
+        "date": "Dec 2026",
+        "image": "/media/certs/datacamp-machine-learning.webp",
+        "width": 800,
+        "height": 461
+      },
+      {
+        "id": "mobile-app",
+        "title": "Mobile App Marketing Track",
+        "issuer": "Maged AbdulQader",
+        "date": "",
+        "image": "/media/certs/mobile-app-marketing.webp",
+        "width": 640,
+        "height": 800
+      },
+      {
+        "id": "g-foundations",
+        "title": "Foundations of Digital Marketing and E-commerce",
+        "issuer": "Google · Coursera",
+        "date": "Jul 2023",
+        "image": "/media/certs/google-foundations.webp",
+        "width": 678,
+        "height": 516
+      },
+      {
+        "id": "g-attract",
+        "title": "Attract and Engage Customers with Digital Marketing",
+        "issuer": "Google · Coursera",
+        "date": "Jul 2023",
+        "image": "/media/certs/google-attract-engage.webp",
+        "width": 678,
+        "height": 523
+      },
+      {
+        "id": "g-likes",
+        "title": "From Likes to Leads: Interact with Customers Online",
+        "issuer": "Google · Coursera",
+        "date": "Aug 2023",
+        "image": "/media/certs/google-likes-to-leads.webp",
+        "width": 679,
+        "height": 521
+      },
+      {
+        "id": "g-email",
+        "title": "Think Outside the Inbox: Email Marketing",
+        "issuer": "Google · Coursera",
+        "date": "Aug 2023",
+        "image": "/media/certs/google-email-marketing.webp",
+        "width": 679,
+        "height": 521
+      },
+      {
+        "id": "g-analytics",
+        "title": "Assess for Success: Marketing Analytics and Measurement",
+        "issuer": "Google · Coursera",
+        "date": "Sep 2023",
+        "image": "/media/certs/google-marketing-analytics.webp",
+        "width": 674,
+        "height": 518
+      },
+      {
+        "id": "g-sale",
+        "title": "Make the Sale: Build, Launch, and Manage E-commerce Stores",
+        "issuer": "Google · Coursera",
+        "date": "Oct 2023",
+        "image": "/media/certs/google-make-the-sale.webp",
+        "width": 681,
+        "height": 526
+      },
+      {
+        "id": "g-loyalty",
+        "title": "Satisfaction Guaranteed: Develop Customer Loyalty Online",
+        "issuer": "Google · Coursera",
+        "date": "Oct 2023",
+        "image": "/media/certs/google-customer-loyalty.webp",
+        "width": 678,
+        "height": 516
+      }
+    ],
+    "additional": [
+      "From Zero to the First 1000 Orders — Osama Gamal",
+      "How to Become One of the Top 10% — Abdo Ramadan",
+      "Business Development — EDGE Education",
+      "Script Writing — Content Planet"
+    ]
+  },
+  "caseStudies": [],
+  "testimonials": [],
+  "faq": [
+    {
+      "question": "Do you work only with ecommerce brands?",
+      "answer": "No. My work also covers B2B and service businesses, including campaigns focused on generating relevant inquiries."
+    },
+    {
+      "question": "Can you help with lead generation?",
+      "answer": "Yes. The scope can include audience research, the offer, the landing-page journey, campaign setup and lead-quality feedback."
+    },
+    {
+      "question": "Can you review tracking before scaling ads?",
+      "answer": "Yes. We can start by reviewing GA4, GTM, key events and the conversion journey to identify measurement gaps."
+    },
+    {
+      "question": "How do you use AI in creative work?",
+      "answer": "I use AI to support concepts, scripts and visual exploration, then connect the creative to a clear test and review process."
+    },
+    {
+      "question": "How does a project start?",
+      "answer": "We discuss the business goal, existing activity and available data, then agree on scope, deliverables and the way we will measure progress."
+    },
+    {
+      "question": "Can you guarantee a specific result?",
+      "answer": "Results depend on the offer, market, budget and execution. We agree on the objective and testing approach, then review the evidence as the work progresses."
+    }
+  ],
+  "contact": {
+    "heading": "Ready for your next growth move?",
+    "serifAccent": "growth",
+    "body": "Tell me about your business, the goal and what you want to improve.",
+    "button": "Discuss Your Project",
+    "services": [
+      "Paid Media",
+      "E-commerce Media Buying",
+      "Lead Generation",
+      "GTM Engineering",
+      "Analytics & Tracking",
+      "AI Creative",
+      "Not sure yet"
+    ],
+    "budgets": [
+      "Prefer not to say",
+      "Under $1,000 / month",
+      "$1,000 – $5,000 / month",
+      "$5,000 – $20,000 / month",
+      "$20,000+ / month"
+    ]
+  },
+  "parts": {
+    "ecommerce": {
+      "id": "part-ecommerce",
+      "number": "01",
+      "label": "Part one",
+      "title": "E-commerce + Tracking",
+      "body": "Media buying for online stores, the GA4 and GTM tracking behind it, real campaign screenshots and the creatives that ran.",
+      "links": [
+        {
+          "label": "Results",
+          "href": "#work"
+        },
+        {
+          "label": "Approach",
+          "href": "#ecommerce"
+        },
+        {
+          "label": "Creative",
+          "href": "#creative"
+        }
+      ]
+    },
+    "b2b": {
+      "id": "part-b2b",
+      "number": "02",
+      "label": "Part two",
+      "title": "B2B + Lead generation",
+      "body": "GTM engineering for B2B: enrichment, inbound and outbound pipelines, plus lead generation campaign results.",
+      "links": [
+        {
+          "label": "Lead gen results",
+          "href": "#leadgen-work"
+        },
+        {
+          "label": "GTM engineering",
+          "href": "#gtm"
+        }
+      ]
+    }
+  },
+  "hiddenSections": [
+    "capabilities",
+    "services",
+    "audiences",
+    "comparison",
+    "measurement",
+    "process",
+    "aboutDiagram"
+  ]
+}

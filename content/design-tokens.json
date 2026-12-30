@@ -1,0 +1,168 @@
+{
+  "version": "1.0",
+  "reference": "https://undertone.framer.website/",
+  "direction": "Undertone-inspired personal marketing portfolio",
+  "evidenceLegend": {
+    "C": "computed rendered style",
+    "O": "observed interaction",
+    "P": "proposed implementation"
+  },
+  "colors": {
+    "midnight": "#030A1F",
+    "navy": "#0A1F4D",
+    "blue": "#2459C9",
+    "sky": "#7DB8FF",
+    "ice": "#D8F4FF",
+    "cyan": "#5AD1FF",
+    "page": "#F6F9FC",
+    "white": "#FFFFFF",
+    "ink": "#0A2540",
+    "body": "#425466",
+    "muted": "#5C6B80",
+    "line": "#E3E8EE",
+    "lightPanel": "#EEF2F7",
+    "onDark": "#CFE8FF",
+    "coral": "#FF8A6B"
+  },
+  "colorEvidence": "C; usage assignments are customized",
+  "gradients": {
+    "hero": {
+      "value": "linear-gradient(180deg,#030A1F 0%,#0A1F4D 42%,#2459C9 78%,#7DB8FF 94%,#D8F4FF 100%)",
+      "evidence": "C"
+    },
+    "heroBloom": {
+      "value": "radial-gradient(55% 100% at 50% 100%,rgba(216,244,255,.85) 0%,rgba(125,184,255,.4) 38%,rgba(125,184,255,0) 100%)",
+      "evidence": "C"
+    },
+    "darkPanel": {
+      "value": "linear-gradient(160deg,#0B2255 0%,#071231 55%,#050B1F 100%)",
+      "evidence": "C"
+    },
+    "footer": {
+      "value": "linear-gradient(180deg,#7DB8FF 0%,#2459C9 20%,#0A1F4D 62%,#030A1F 100%)",
+      "evidence": "P"
+    },
+    "signal": {
+      "value": "linear-gradient(90deg,transparent,#5AD1FF,#2459C9,transparent)",
+      "evidence": "P"
+    }
+  },
+  "typography": {
+    "sans": "Hanken Grotesk",
+    "serif": "Instrument Serif",
+    "serifStyle": "italic",
+    "arabic": "IBM Plex Sans Arabic",
+    "mono": "ui-monospace, SFMono-Regular, Consolas, monospace",
+    "heroDesktopPx": 76,
+    "sectionDesktopPx": 44,
+    "numberDesktopPx": 56,
+    "bodyDesktopPx": 18,
+    "navPx": 15,
+    "labelPx": 13,
+    "heroResponsive": "clamp(40px,5.8vw,76px)",
+    "sectionResponsive": "clamp(32px,3.4vw,44px)",
+    "bodyLineHeight": 1.65,
+    "headingLineHeight": 1.08,
+    "arabicLineHeight": 1.8,
+    "evidence": "families sans/serif and desktop sizes C; responsive/Arabic/mono/line-height P"
+  },
+  "layout": {
+    "maxWidthPx": 1180,
+    "mobileGutterPx": 24,
+    "sectionSpaceDesktopPx": 112,
+    "sectionSpaceMobilePx": 64,
+    "spacingPx": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64,
+      96,
+      112
+    ],
+    "radiusPx": {
+      "major": 28,
+      "card": 24,
+      "nested": 16,
+      "icon": 12,
+      "pill": 999
+    },
+    "borderPx": 1,
+    "breakpointsPx": {
+      "mobile": 768,
+      "desktop": 1200
+    },
+    "evidence": "P"
+  },
+  "motion": {
+    "observedCss": {
+      "statusPulseMs": 1400,
+      "barLoopVariantsMs": [
+        700,
+        880,
+        1060,
+        1240
+      ],
+      "demoEntranceMs": 450,
+      "demoCaretMs": 800,
+      "localEntranceVariantsMs": [
+        450,
+        500,
+        600
+      ],
+      "evidence": "C; these are local component timings, not all animation timings"
+    },
+    "proposed": {
+      "revealMs": 550,
+      "revealYPx": 18,
+      "staggerMs": 60,
+      "navMs": 220,
+      "hoverMs": 180,
+      "hoverYPx": -2,
+      "tabMs": 240,
+      "tabYPx": 8,
+      "faqMs": 240,
+      "typingCharMs": 24,
+      "heroWaveMs": [
+        4000,
+        7000
+      ],
+      "connectorMs": 2800,
+      "railSweepMs": 6000,
+      "toolsMarqueeMs": 32000,
+      "testimonialAutoplayMs": 7000,
+      "easing": [
+        0.22,
+        1,
+        0.36,
+        1
+      ]
+    },
+    "defaults": {
+      "autoplayTestimonials": false,
+      "ambientOn": true,
+      "pauseOffscreen": true,
+      "pauseWhenHidden": true,
+      "reducedMotion": "static ambient; full demo text; no autoplay; retain functional controls",
+      "scrollHijacking": false,
+      "musicOrSpeech": false
+    }
+  },
+  "brand": {
+    "wordmark": "Mohamed Usama",
+    "compactMark": "MU",
+    "logoDirectionOnly": true,
+    "minWordmarkWidthPx": 140,
+    "minIconPx": 24,
+    "clearSpace": "one M cap-height"
+  },
+  "validationWidthsPx": [
+    390,
+    768,
+    1024,
+    1440
+  ]
+}
